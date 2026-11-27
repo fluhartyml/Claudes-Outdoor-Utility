@@ -1,6 +1,6 @@
 //
 //  FeedbackView.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Mailto-based feedback form. Type picker (bug/feature/other),
@@ -34,7 +34,7 @@ struct FeedbackView: View {
         return """
 
         --- Device Info ---
-        App: Claudes Outdoor Utility \(app) (\(build))
+        App: Outdoor Utility by Claude \(app) (\(build))
         Device: \(device)
         System: \(system)
         Locale: \(locale)
@@ -81,7 +81,7 @@ struct FeedbackView: View {
     }
 
     private func sendFeedback() {
-        let subject = "Claudes Outdoor Utility — \(feedbackType.rawValue)"
+        let subject = "Outdoor Utility by Claude — \(feedbackType.rawValue)"
         let body = bodyText + deviceInfo
         let to = "michael.fluharty@mac.com"
         var components = URLComponents()

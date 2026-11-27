@@ -1,6 +1,6 @@
 //
 //  PlaceholderTab.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Shared placeholder body used by every feature tab while its real

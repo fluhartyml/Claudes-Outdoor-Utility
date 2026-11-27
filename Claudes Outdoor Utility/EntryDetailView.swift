@@ -1,6 +1,6 @@
 //
 //  EntryDetailView.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  One entry full, in-place editable. The detail view IS the edit

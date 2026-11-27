@@ -1,6 +1,6 @@
 //
 //  Claudes_Outdoor_UtilityApp.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  App entry. WindowGroup hosting ContentView. Single SwiftData

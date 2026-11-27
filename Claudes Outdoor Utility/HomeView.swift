@@ -1,6 +1,6 @@
 //
 //  HomeView.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Full-tab MapKit map of every saved entry. Each entry renders as

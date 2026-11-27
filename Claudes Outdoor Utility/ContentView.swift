@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Root TabView shell. Four tabs: Home (map of past entries),

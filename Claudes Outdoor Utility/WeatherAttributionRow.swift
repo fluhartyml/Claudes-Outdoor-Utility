@@ -1,6 +1,6 @@
 //
 //  WeatherAttributionRow.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Single-Link row reading "Weather data provided by  Weather"

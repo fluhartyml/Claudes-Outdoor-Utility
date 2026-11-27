@@ -1,6 +1,6 @@
 //
 //  UnderTheHoodView.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  In-app source tour. Lists every Swift file with a one-line

@@ -1,6 +1,6 @@
 //
 //  AboutView.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  The (i)-launched sheet that every tab shares via AppShell. Same
@@ -36,7 +36,7 @@ struct AboutView: View {
                         )
                         .padding(.top, 16)
 
-                    Text("Claudes Outdoor Utility")
+                    Text("Outdoor Utility")
                         .font(.title2)
 
                     Text(appVersion)

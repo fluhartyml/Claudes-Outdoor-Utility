@@ -1,6 +1,6 @@
 //
 //  DeveloperNotes.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Architecture map authored before any feature work. Mirrors the
@@ -14,7 +14,7 @@ enum DeveloperNotes {
 
     // MARK: - Mission
 
-    /// Claudes Outdoor Utility is a weather-stamped photo journal for
+    /// Outdoor Utility by Claude is a weather-stamped photo journal for
     /// iPhone and iPad. One tap captures a photo, current weather, your
     /// location, a title, and a free-text note — one entry, frozen.
     /// Browse past entries chronologically or pinned on a map.

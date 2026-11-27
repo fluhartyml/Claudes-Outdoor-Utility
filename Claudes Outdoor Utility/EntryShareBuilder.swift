@@ -1,6 +1,6 @@
 //
 //  EntryShareBuilder.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Composes the multi-item bundle for sharing one OutsideLog via the
@@ -66,7 +66,7 @@ enum EntryShareBuilder {
         lines.append("")
         lines.append(mapsURL)
         lines.append("")
-        lines.append("Logged with Claudes Outdoor Utility.")
+        lines.append("Logged with Outdoor Utility by Claude.")
 
         return lines.joined(separator: "\n")
     }

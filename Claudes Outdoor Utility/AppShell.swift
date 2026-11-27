@@ -1,6 +1,6 @@
 //
 //  AppShell.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Wrapping container that adds NavigationStack + (i) info button

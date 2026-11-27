@@ -1,6 +1,6 @@
 //
 //  WeatherFetcher.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Thin async wrapper around WeatherKit's WeatherService. Given a

@@ -1,6 +1,6 @@
 //
 //  OutsideLog.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  The app's single SwiftData @Model. Every journal entry is one

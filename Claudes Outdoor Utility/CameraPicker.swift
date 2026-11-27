@@ -1,6 +1,6 @@
 //
 //  CameraPicker.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  UIImagePickerController wrapped as a SwiftUI sheet. Camera-only

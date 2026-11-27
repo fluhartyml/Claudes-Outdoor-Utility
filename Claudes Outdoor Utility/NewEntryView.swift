@@ -1,6 +1,6 @@
 //
 //  NewEntryView.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Capture flow. Title TextField, "Add Photo" confirmation dialog

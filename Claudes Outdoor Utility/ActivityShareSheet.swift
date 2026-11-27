@@ -1,6 +1,6 @@
 //
 //  ActivityShareSheet.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Thin SwiftUI wrapper around UIActivityViewController. Used when

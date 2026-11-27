@@ -1,6 +1,6 @@
 //
 //  LocationManager.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Thin wrapper around CLLocationManager. Owns authorization state,

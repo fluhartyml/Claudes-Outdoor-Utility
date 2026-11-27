@@ -1,6 +1,6 @@
 //
 //  MapSnapshotter.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Async wrapper around MKMapSnapshotter. Renders a static map image

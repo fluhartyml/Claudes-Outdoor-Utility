@@ -1,6 +1,6 @@
 //
 //  LogView.swift
-//  Claudes Outdoor Utility
+//  Outdoor Utility by Claude
 //
 //  ── Under the Hood ──────────────────────────────────────────────
 //  Reverse-chronological list of past entries. Each row leads with
